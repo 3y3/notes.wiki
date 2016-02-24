@@ -1,4 +1,4 @@
-#####Sections
+###Sections:
 - [module](https://github.com/3y3/notes/wiki/manifest.json#module-section)
 - [agents](https://github.com/3y3/notes/wiki/manifest.json#agents-section)
 - [protocol](https://github.com/3y3/notes/wiki/manifest.json#protocol-section)
