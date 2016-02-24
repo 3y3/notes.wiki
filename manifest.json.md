@@ -1,3 +1,8 @@
+#####Sections
+- [module](https://github.com/3y3/notes/wiki/manifest.json#module-section)
+- [agents](https://github.com/3y3/notes/wiki/manifest.json#agents-section)
+- [protocol](https://github.com/3y3/notes/wiki/manifest.json#protocol-section)
+
 Each manifest section is optional and can be defined directly in `manifest.json` or in separated requirable files. 
 
 Example:
