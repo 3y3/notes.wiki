@@ -1,1 +1,2 @@
 - [Plugins](https://github.com/3y3/notes/wiki/Plugins)
+  - [manifest.json](https://github.com/3y3/notes/wiki/manifest.json)
