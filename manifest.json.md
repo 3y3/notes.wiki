@@ -1,4 +1,4 @@
-###Sections:
+### Sections:
 - [module](https://github.com/3y3/notes/wiki/manifest.json#module-section)
 - [agents](https://github.com/3y3/notes/wiki/manifest.json#agents-section)
 - [protocol](https://github.com/3y3/notes/wiki/manifest.json#protocol-section)
@@ -16,7 +16,7 @@ Example:
 }
 ```
 
-###`module` section
+### module
 This section serves for overriding Node Inspector front-end. In other words this is good place to make some changes in DevTools interface.
 #####Fields:
 <table>
@@ -73,7 +73,7 @@ This section serves for overriding Node Inspector front-end. In other words this
 }
 ```
 
-###`agents` section
+### agents
 This section serves for extending Node Inspector agents. 
 <br>Each agent would be loaded in Node Inspector and will handle commands from frontend. It also can inject scripts in debugged application.
 <br><br>Section content is a list of file names (relative to plugin root) which should be loaded in Node Inspector on startup.
